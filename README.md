@@ -1,2 +1,2 @@
-# bookish-fiesta
+# Note Making App
 MERN Stack learning.
