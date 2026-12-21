@@ -25,4 +25,6 @@ Thumbs.db
 .vscode/*
 !.vscode/extensions.json
 
-middleware/
+# Local planning notes
+IMPLEMENTATION_PLAN.md
+implementation-plan.md
