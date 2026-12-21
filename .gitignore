@@ -24,3 +24,5 @@ Thumbs.db
 # Local editor settings
 .vscode/*
 !.vscode/extensions.json
+
+middleware/
