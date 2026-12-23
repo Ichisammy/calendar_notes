@@ -36,7 +36,7 @@ frontend/src/
   App.jsx       # Main state and view switching
 ```
 
-## Design Choices (Brief)
+## Design Choices
 
 - **Dates as `YYYY-MM-DD` strings:** Keeps notes on the exact day you picked without timezone shifting (e.g., IST vs UTC).
 - **Multiple notes per date:** Lets you add several short notes to the same day instead of cramming everything into one box.
@@ -107,7 +107,7 @@ Also verified with `node --check` on backend files and `npm --prefix frontend ru
 ### Step 4: Browse all notes with their dates in the Notes View
 ![Step 4 - Notes view with search and bookmark filter](screenshots/Screenshot%202026-12-21%20171308.png)
 
-## AI Development Experience (Code0 / CodeZero)
+## AI Development Experience (Code0)
 
 **How Code0 works:** CodeZero (`frigga.code0`) is a VS Code extension that indexes the repo locally into a graph so you can ask questions about your files and dependencies without uploading source code. Chats run locally through OpenRouter or an existing coding agent CLI.
 
